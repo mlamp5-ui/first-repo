@@ -1,4 +1,4 @@
 # first-repo
 My first GitHub repository is complete!
-I love GitHub
+I love GitHub 
 This class is Awesome!
